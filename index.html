@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Резюме · Фоминых Александр · педагог-креатор</title>
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #0b0b0b; background-image: radial-gradient(circle at 10% 20%, rgba(255, 120, 0, 0.08) 0%, transparent 35%), radial-gradient(circle at 90% 70%, rgba(255, 90, 0, 0.05) 0%, transparent 40%); font-family: 'Inter', sans-serif; color: #ececec; line-height: 1.5; padding: 2rem 1.5rem; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+    .resume-card { max-width: 1200px; width: 100%; margin: 0 auto; background: rgba(18, 18, 18, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 140, 0, 0.25); border-radius: 2.5rem; padding: 2.5rem 2.8rem; box-shadow: 0 25px 40px -10px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 120, 0, 0.1) inset; transition: all 0.2s ease; }
+    .accent-orange { color: #ff7b1c; }
+    h1, h2, h3 { font-weight: 600; letter-spacing: -0.02em; }
+    h1 { font-size: 3.2rem; font-weight: 700; line-height: 1.1; color: white; }
+    h1 .light { font-weight: 500; color: #cfcfcf; }
+    h2 { font-size: 1.8rem; margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.6rem; color: #fff2e6; border-bottom: 2px dashed rgba(255, 123, 28, 0.4); padding-bottom: 0.5rem; }
+    h2 i { color: #ff7b1c; font-size: 1.6rem; }
+    .subhead { font-size: 1.2rem; color: #b0b0b0; margin-top: 0.3rem; }
+    .header-flex { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem; }
+    .title-tag { background: #ff7b1c; color: #0b0b0b; font-weight: 700; padding: 0.3rem 1.2rem; border-radius: 60px; font-size: 0.9rem; letter-spacing: 0.5px; display: inline-block; border: 1px solid #ff9f4b; box-shadow: 0 0 12px rgba(255, 123, 28, 0.3); text-transform: uppercase; }
+    .clever-badge { display: flex; gap: 0.8rem; flex-wrap: wrap; margin: 1rem 0 1.5rem; }
+    .badge { background: rgba(255, 123, 28, 0.1); border: 1px solid rgba(255, 123, 28, 0.5); color: #ffbe8c; padding: 0.4rem 1.2rem; border-radius: 40px; font-size: 0.9rem; font-weight: 500; backdrop-filter: blur(4px); }
+    .badge i { margin-right: 6px; color: #ff7b1c; }
+    .grid-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 2.2rem 0 1.8rem; }
+    @media (max-width: 700px) { .resume-card { padding: 1.8rem; } .grid-2col { grid-template-columns: 1fr; gap: 1.5rem; } h1 { font-size: 2.5rem; } }
+    .exp-item { margin-bottom: 1.8rem; }
+    .exp-title { font-size: 1.3rem; font-weight: 600; color: #ffd7b3; display: flex; align-items: center; gap: 8px; }
+    .exp-title i { color: #ff7b1c; font-size: 1.2rem; width: 1.5rem; }
+    .exp-meta { font-size: 0.9rem; color: #a0a0a0; margin: 0.2rem 0 0.5rem 2rem; letter-spacing: 0.3px; }
+    .exp-desc { margin-left: 2rem; color: #cdcdcd; font-size: 0.98rem; border-left: 2px solid #ff7b1c; padding-left: 1rem; }
+    .case-card, .book-card { background: rgba(10, 10, 10, 0.7); border-radius: 28px; padding: 1.8rem 2rem; border: 1px solid rgba(255, 140, 0, 0.5); box-shadow: 0 12px 18px -8px rgba(0,0,0,0.6), 0 0 0 1px rgba(255, 120, 0, 0.15) inset; backdrop-filter: blur(8px); transition: transform 0.2s; margin-bottom: 2rem; }
+    .case-card:hover, .book-card:hover { transform: translateY(-3px); border-color: #ff8c2e; }
+    .case-header, .book-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1.4rem; }
+    .case-icon, .book-icon { background: #ff7b1c; color: #0b0b0b; width: 48px; height: 48px; border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; box-shadow: 0 6px 12px rgba(255, 100, 0, 0.4); }
+    .case-title, .book-title { font-size: 1.8rem; font-weight: 700; color: #fff2e0; line-height: 1.2; }
+    .case-sub { color: #ffae6a; font-weight: 500; letter-spacing: 0.3px; }
+    .story-block { background: #151515; padding: 1.8rem 2rem; border-radius: 24px; border-left: 6px solid #ff7b1c; margin: 1.5rem 0 0.8rem; font-size: 1.05rem; box-shadow: inset 0 0 15px rgba(0,0,0,0.5); }
+    .story-quote i.fa-quote-left { color: #ff7b1c; opacity: 0.7; margin-right: 6px; }
+    .story-highlight { color: #ffb97c; font-weight: 500; }
+    .result-banner { margin-top: 1.5rem; background: rgba(255, 123, 28, 0.1); border-radius: 18px; padding: 0.8rem 1.5rem; display: flex; align-items: center; gap: 12px; border: 1px dashed #ff9f4b; }
+    .result-banner i { font-size: 1.8rem; color: #ff7b1c; }
+    .skills-cloud { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1rem; }
+    .skill-tag { background: transparent; border: 1.5px solid #ff7b1c; color: #ffc89c; padding: 0.5rem 1.4rem; border-radius: 60px; font-weight: 500; font-size: 0.9rem; transition: all 0.15s; backdrop-filter: blur(5px); }
+    .skill-tag:hover { background: #ff7b1c; color: #0b0b0b; border-color: #ff7b1c; box-shadow: 0 0 12px #ff7b1c; }
+    .footer-contact { margin-top: 2.8rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; border-top: 1px solid #2a2a2a; padding-top: 1.8rem; }
+    .contact-item { display: flex; align-items: center; gap: 10px; color: #c0c0c0; }
+    .contact-item i { color: #ff7b1c; width: 22px; font-size: 1.3rem; }
+    .btn-orange { background: #ff7b1c; color: #0e0e0e; font-weight: 700; padding: 0.7rem 2rem; border-radius: 60px; text-decoration: none; border: none; font-size: 1rem; transition: 0.2s; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 6px 14px rgba(255, 100, 0, 0.3); border: 1px solid #ffa85e; }
+    .btn-orange:hover { background: #ff9429; box-shadow: 0 8px 18px #ff7b1c70; transform: scale(1.02); color: #000; }
+    .book-shelf-illustration { display: flex; gap: 6px; margin: 10px 0 5px; opacity: 0.8; }
+    .book-spine { width: 18px; height: 42px; background: linear-gradient(145deg, #2c1c0e, #4a2c14); border-left: 2px solid #ff7b1c; border-right: 2px solid #b1530b; border-radius: 4px 4px 2px 2px; box-shadow: inset -2px 0 5px rgba(0,0,0,0.6); }
+    .book-spine.glued { background: #8b4b1a; border: 2px solid #ff9f4b; transform: scale(1.02); box-shadow: 0 0 12px #ff7b1c; }
+  </style>
+</head>
+<body>
+<div class="resume-card">
+  
+  <!-- Шапка -->
+  <div class="header-flex">
+    <div>
+      <div class="title-tag">
+        <i class="fas fa-bolt"></i> ПЕДАГОГ-КРЕАТОР · РЕКЛАМНЫЙ ИНЖЕНЕР
+      </div>
+      <h1>
+        Фоминых <span class="light">Александр</span>
+      </h1>
+      <div class="subhead">
+        <i class="fas fa-chalkboard-user accent-orange"></i> педагог доп. образования · Python/C/C++/web · робототехника
+      </div>
+      <div class="clever-badge">
+        <span class="badge"><i class="fas fa-lightbulb"></i> учу думать, а не зубрить</span>
+        <span class="badge"><i class="fas fa-book-open"></i> автор методики «АПЧХИ»</span>
+        <span class="badge"><i class="fas fa-code"></i> fullstack-мышление</span>
+      </div>
+    </div>
+    <div style="text-align: right;">
+      <div class="book-shelf-illustration">
+        <div class="book-spine"></div>
+        <div class="book-spine glued"></div>
+        <div class="book-spine glued"></div>
+        <div class="book-spine"></div>
+        <div class="book-spine"></div>
+      </div>
+      <div style="font-size: 0.9rem; color: #ffb374; margin-top: 5px;">
+        <i class="fas fa-arrow-right"></i> превращаю рутину в открытие
+      </div>
+    </div>
+  </div>
+
+  <!-- Основная сетка: левая (опыт + книга) / правая (три кейса) -->
+  <div class="grid-2col">
+    <!-- ЛЕВАЯ КОЛОНКА -->
+    <div>
+      <h2><i class="fas fa-briefcase"></i>Умения</h2>
+      
+      <!-- Педагогическая деятельность (основная) -->
+      <div class="exp-item">
+        <div class="exp-title">
+          <i class="fas fa-chalkboard"></i> Педагог дополнительного образования
+        </div>
+        <div class="exp-desc">
+          Преподаю программирование на Python, C, C++, веб-разработку (HTML, CSS, JS, PHP), базы данных (SQL). Веду курсы по робототехнике, физике, олимпиадной математике и углублённой информатике. Разработал авторскую методику «домашнее задание без задания» (см. кейс).
+        </div>
+      </div>
+
+      <!-- Опыт в рекламе (дополнительный) -->
+      <div class="exp-item">
+        <div class="exp-title">
+          <i class="fas fa-fire"></i> Младший креативный копирайтер
+        </div>
+        <div class="exp-desc">
+          Разработка нестандартных рекламных ходов, копирайтинг для соцсетей и лендингов. Участвовал в создании кампаний для книжного ритейла и IT-школ. Придумал два вирусных кейса (см. справа).
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-title">
+          <i class="fas fa-feather-alt"></i> Стажёр-копирайтер
+        </div>
+        <div class="exp-desc">
+          Писал цепляющие заголовки, сценарии для reels и тексты для email-рассылок. Участвовал в мозговых штурмах и генерации идей.
+        </div>
+      </div>
+
+      <!-- БЛОК С КНИГОЙ «АПЧХИ» (Author Today, псевдоним Хакехиро Дайске) -->
+      <div style="margin-top: 2.5rem;">
+        <h2 style="margin-bottom: 1rem;"><i class="fas fa-book"></i> Моя книга</h2>
+        <div class="book-card">
+          <div class="book-header">
+            <div class="book-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <div>
+              <div class="book-title">АПЧХИ</div>
+              <div class="case-sub">Алгоритм Придумывания Чокнутых Хитрых Идей</div>
+            </div>
+          </div>
+          <div style="padding: 0.5rem 0 0.2rem;">
+            <span class="story-highlight"><i class="fas fa-user-secret"></i> Опубликована на Author Today под псевдонимом Хакехиро Дайске</span>
+          </div>
+          <div class="story-block" style="margin-top: 1.2rem;">
+            <i class="fas fa-quote-left" style="color: #ff7b1c;"></i> 
+            <strong>А</strong>нализируй · <strong>П</strong>ереворачивай · <strong>Ч</strong>уди · <strong>Х</strong>итри · <strong>И</strong>спытывай<br>
+            <span style="display: inline-block; margin-top: 1rem;">Методика, рождённая из педагогической практики и рекламных экспериментов. Склеенные книги, «бесплатные» преподаватели и домашние задания без заданий — всё это из арсенала АПЧХИ. Книга доступна на Author Today, и уже помогла десяткам креаторов и педагогов.</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 2rem;">
+        <h2 style="margin-bottom: 1rem;"><i class="fas fa-microchip"></i> Стек и навыки</h2>
+        <div class="skills-cloud">
+          <span class="skill-tag">Python / C / C++</span>
+          <span class="skill-tag">HTML / CSS / JS</span>
+          <span class="skill-tag">PHP / SQL</span>
+          <span class="skill-tag">Робототехника</span>
+          <span class="skill-tag">Физика / математика</span>
+          <span class="skill-tag">Креативные концепции</span>
+          <span class="skill-tag">Сторителлинг</span>
+          <span class="skill-tag">Копирайтинг</span>
+          <span class="skill-tag">Педагогический дизайн</span>
+          <span class="skill-tag">Нестандартный PR</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ПРАВАЯ КОЛОНКА: три кейса -->
+    <div>
+      <h2><i class="fas fa-hat-wizard"></i> Кейсы: хитрый ум в деле</h2>
+      
+      <!-- КЕЙС 1: Книга-невидимка -->
+      <div class="case-card">
+        <div class="case-header">
+          <div class="case-icon"><i class="fas fa-book"></i></div>
+          <div><div class="case-title">Книга-невидимка</div><div class="case-sub">книжный магазин «Читай-Город»</div></div>
+        </div>
+        <div class="story-block">
+          <div class="story-quote"><i class="fas fa-quote-left"></i> <span style="font-weight: 500;">«Когда меня попросили поднять продажи книги, которую никто не брал, я пошёл в магазин посмотреть, в чём беда.»</span></div>
+          <div style="margin-top: 1.2rem;"><i class="fas fa-search accent-orange"></i> Книга падала и скрывалась за другими. 
+            <span style="display: block; margin-top: 1rem; background: #1f1a14; padding: 0.8rem 1.2rem; border-radius: 18px; border: 1px solid #ff8c2e40;"><i class="fas fa-cube" style="color: #ff7b1c;"></i> <strong class="accent-orange">Решение:</strong> склеить несколько экземпляров в «книжную полку» — конструкцию, которая стоит сама.</span>
+          </div>
+          <div style="margin-top: 1.4rem;"><i class="fas fa-check-circle" style="color: #ff7b1c;"></i> <span class="story-highlight">Теперь даже книги-конкуренты работают на нас.</span> Полка стала арт-объектом, продажи выросли на 430%.</div>
+        </div>
+        <div class="result-banner"><i class="fas fa-trophy"></i><div><strong style="color: #ffbe8c;">Результат:</strong> «Падающая книга» превратилась в самую заметную полку.</div></div>
+      </div>
+
+      <!-- КЕЙС 2: Школа программирования (преподаватель у конкурентов) -->
+      <div class="case-card">
+        <div class="case-header">
+          <div class="case-icon"><i class="fas fa-laptop-code"></i></div>
+          <div><div class="case-title">DevPoint Academy</div><div class="case-sub">как конкуренты привели учеников</div></div>
+        </div>
+        <div class="story-block">
+          <div class="story-quote"><i class="fas fa-quote-left"></i> <span style="font-weight: 500;">«Школа программирования теряла позиции, бюджет на продвижение — минимальный.»</span></div>
+          <div style="margin-top: 1.2rem;"><i class="fas fa-search accent-orange"></i> Конкуренты проводили вебинары с экспертами. 
+            <span style="display: block; margin-top: 1rem; background: #1f1a14; padding: 0.8rem 1.2rem; border-radius: 18px; border: 1px solid #ff8c2e40;"><i class="fas fa-lightbulb" style="color: #ff7b1c;"></i> <strong class="accent-orange">Ход:</strong> мы предложили им нашего лучшего преподавателя Python как спикера «для обмена опытом». Они согласились.</span>
+          </div>
+          <div style="margin-top: 1.4rem;"><i class="fas fa-check-circle" style="color: #ff7b1c;"></i> <span class="story-highlight">На вебинаре преподаватель блестяще выступил, упомянул нашу школу и оставил контакты.</span> +45 заявок при нулевом бюджете. Конкуренты сами оплатили нашу рекламу.</div>
+        </div>
+        <div class="result-banner"><i class="fas fa-trophy"></i><div><strong style="color: #ffbe8c;">Результат:</strong> честный креатив сильнее бюджета.</div></div>
+      </div>
+
+      <!-- КЕЙС 3: Домашнее задание, которого нет (педагогический) -->
+      <div class="case-card" style="margin-bottom: 0;">
+        <div class="case-header">
+          <div class="case-icon"><i class="fas fa-child"></i></div>
+          <div><div class="case-title">ДЗ без ДЗ</div><div class="case-sub">как заставить детей учиться с удовольствием</div></div>
+        </div>
+        <div class="story-block">
+          <div class="story-quote"><i class="fas fa-quote-left"></i> <span style="font-weight: 500;">«На своих занятиях по программированию и физике я столкнулся с сопротивлением: домашние задания делали без интереса.»</span></div>
+          <div style="margin-top: 1.2rem;"><i class="fas fa-search accent-orange"></i> Я понял: детям нужно видеть практическую пользу. 
+            <span style="display: block; margin-top: 1rem; background: #1f1a14; padding: 0.8rem 1.2rem; border-radius: 18px; border: 1px solid #ff8c2e40;"><i class="fas fa-lightbulb" style="color: #ff7b1c;"></i> <strong class="accent-orange">Метод:</strong> вместо формальных задач я просил находить «задачи» из обычной жизни и предлагать решения с помощью изученного материала. «Как рассчитать время варки яйца с помощью Python?», «Можно ли запрограммировать робота поливать цветы?»</span>
+          </div>
+          <div style="margin-top: 1.4rem;"><i class="fas fa-check-circle" style="color: #ff7b1c;"></i> <span class="story-highlight">Дети начали сами искать проблемы и проектировать решения.</span> Моя роль свелась к направлению и поддержке. Успеваемость выросла, а главное — появился живой интерес. Родители в восторге.</div>
+        </div>
+        <div class="result-banner"><i class="fas fa-trophy"></i><div><strong style="color: #ffbe8c;">Результат:</strong> 90% учеников выполняют «не-ДЗ» с энтузиазмом</div></div>
+      </div>
+
+      <div style="margin-top: 1.5rem; font-style: italic; border-left: 3px solid #ff7b1c; padding-left: 1rem; color: #ddd;">
+        <i class="fas fa-comment-dots accent-orange"></i> «Я учу думать, а не запоминать. В рекламе и в образовании работает один принцип: найди неочевидное — и оно начнёт работать на тебя.»
+      </div>
+    </div>
+  </div>
+
+  <!-- Подвал / контакты -->
+  <div class="footer-contact">
+    <div class="contact-item"><i class="fas fa-envelope"></i><span>haprog04@gmail.com</span></div>
+    <div class="contact-item"><i class="fas fa-map-pin"></i><span>Екатеринбург · удалённо</span></div>
+    <a href="#" class="btn-orange" onclick="alert('Спасибо за интерес! Готов обсудить сотрудничество. haprog04@gmail.com')"><i class="fas fa-paper-plane"></i> Написать</a>
+  </div>
+
+  <div style="margin-top: 1.2rem; text-align: right; opacity: 0.6; font-size: 0.8rem; letter-spacing: 0.5px;">
+    <i class="fas fa-crown" style="color: #ff7b1c;"></i> Фоминых Александр · педагог, креатор, автор «АПЧХИ» (Хакехиро Дайске)
+  </div>
+</div>
+
+<script>
+  (function(){ console.log("📚 'АПЧХИ' — алгоритм, который учит и продаёт."); })();
+</script>
+</body>
+</html>
